@@ -17,7 +17,7 @@
 
 ## About Me
 
-I'm a **Senior Software Engineer with 16+ years of enterprise software engineering experience**, specialising in **.NET/C#, Microsoft Azure, scalable backend systems, data platforms, and applied AI**.
+I'm a **Senior Software Engineer with 15+ years of enterprise software engineering experience**, specialising in **.NET/C#, Microsoft Azure, scalable backend systems, data platforms, and applied AI**.
 
 My current focus is on moving from senior engineering into **technical architecture and AI-enabled platform engineering**, combining established enterprise engineering practices with **RAG, agentic workflows, MCP, semantic search, and cloud AI services**.
 
@@ -45,7 +45,7 @@ A personal AI platform that combines my professional knowledge with a production
 - Multilingual knowledge base and semantic retrieval
 - Grounded responses using source-bound career information
 - React + TypeScript frontend
-- Node.js + Express + Prisma + SQLite backend
+- Rust + Axum + SQLx + SQLite backend
 - Gemini embeddings and vector retrieval
 - FastAPI + Crawl4AI + Playwright crawling pipeline
 - MCP stdio / JSON-RPC integration

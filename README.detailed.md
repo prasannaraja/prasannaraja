@@ -20,11 +20,11 @@
 
 ## Executive Summary
 
-I am a **Senior Software Engineer** (currently at KPMG Malta, targeting Technical Architect & Solutions Architect roles) with **18+ years of total verifiable engineering foundation**, including **15+ continuous years of post-degree enterprise software engineering and solutions architecture experience (2010 – Present)** across **Malta (EU), United Arab Emirates, United Kingdom, and India**.
+I am a **Senior Software Engineer** (currently at KPMG Malta, targeting Technical Architect & Solutions Architect roles) with **15+ continuous years of post-degree enterprise software engineering and solutions architecture experience (2010 – Present)**, built on earlier telecom / R&D technical roles from 2001 across **Malta (EU), United Arab Emirates, United Kingdom, and India**.
 
 My architectural focus bridges:
 - **Cloud-Native & Distributed Microservices:** High-throughput .NET Core / C# APIs, modular microservices, CQRS, and resilient event-driven architectures on **Microsoft Azure**.
-- **Modern Enterprise Web Engineering:** Mission-critical SPAs, component design systems, and state-managed frontend architectures using **Angular (15–18)**, **React 18**, and **TypeScript**.
+- **Modern Enterprise Web Engineering:** Mission-critical SPAs, component design systems, and state-managed frontend architectures using **Angular (15–18)**, **React 19**, and **TypeScript**.
 - **Applied AI & Decision Intelligence:** Production Retrieval-Augmented Generation (**RAG**), semantic vector search, high-resolution geospatial analytics (**Uber H3 L10 + Mapbox GL**), and conversational AI digital twins powered by **Azure OpenAI** and **Google Gemini**.
 - **Data & Enterprise Analytics:** Scalable SQL Server data tiers, distributed **Redis** caching, multi-tenant relational schemas, and enterprise BI platforms (**Qlik Sense**, NPrinting).
 
