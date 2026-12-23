@@ -34,26 +34,33 @@ I enjoy working on systems where architecture, performance, data, and developer 
 
 ---
 
-## Featured Project — AI Digital Twin
+## Featured Projects
 
-### [Interactive Career Platform & AI Digital Twin](https://prasannaraja.github.io/)
+### Governed Multi-Agent Assistant
 
-A personal AI platform that combines my professional knowledge with a production-style **RAG architecture**.
+A multi-agent system I built to research companies and manage my email and calendar, with governed AI calls. It also includes an advisor that helps me with job applications.
 
 **Highlights:**
 
-- Multilingual knowledge base and semantic retrieval
-- Grounded responses using source-bound career information
-- React + TypeScript frontend
-- Rust + Axum + SQLx + SQLite backend
-- Gemini embeddings and vector retrieval
-- FastAPI + Crawl4AI + Playwright crawling pipeline
-- MCP stdio / JSON-RPC integration
-- Prompt-injection and SSRF protection
-- Telemetry and knowledge-gap analysis
-- Docker, Nginx, Let's Encrypt and GitHub Actions
+- LangGraph orchestrator delegating to specialised agents (job triage, company and job research, tailored documents with a critic that checks every claim)
+- Tool registry of 55 tools (native and MCP), a code sandbox and document analysis; work flows through Redis Streams queues
+- Every cloud model call behind a self-hosted LLM gateway (LiteLLM): keys held by the gateway, per-agent cost tags, daily budgets and rate limits, and an audit trail
+- Private by design: personal chats on a local model, only masked text (Presidio) reaches the cloud, every step traced in self-hosted Langfuse
+- Chrome and Safari extension that analyses a job page and opens a page chat with the advisor
 
-> **Why it matters:** this project demonstrates how I apply enterprise software engineering principles to modern AI systems rather than treating AI as a standalone feature.
+### [AI Digital Twin](https://prasannaraja.github.io/)
+
+A personal AI platform on my portfolio that answers questions about my career with a production-style **RAG architecture**.
+
+**Highlights:**
+
+- Multilingual knowledge base and semantic retrieval, with grounded, source-bound answers
+- React + TypeScript frontend; Rust + Axum + SQLx + SQLite backend
+- Gemini embeddings and vector retrieval; FastAPI + Crawl4AI + Playwright crawling pipeline
+- MCP stdio / JSON-RPC integration; prompt-injection and SSRF protection
+- Telemetry and knowledge-gap analysis; Docker, Nginx, Let's Encrypt and GitHub Actions
+
+> **Why it matters:** these projects show how I apply enterprise software engineering principles to modern AI systems rather than treating AI as a standalone feature.
 
 ---
 
