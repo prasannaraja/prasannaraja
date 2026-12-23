@@ -29,7 +29,7 @@ I enjoy working on systems where architecture, performance, data, and developer 
 - **Cloud & Azure** — Azure SQL, Functions, Queue Storage, Key Vault, App Insights, Azure OpenAI and cloud-native workloads
 - **Enterprise Web Applications** — React, Angular, TypeScript and modern component-driven applications
 - **Data & Analytics** — SQL Server, Redis, geospatial analytics, multi-tenant data platforms and BI
-- **Applied AI** — RAG, semantic/vector retrieval, AI assistants, agentic workflows and MCP-based tooling
+- **Generative AI** — RAG and semantic retrieval, multi-agent orchestration (LangGraph), MCP-based tooling, LLM evaluation and monitoring (Langfuse), AI security (PII masking, prompt-injection guards, grounded answers) and AI-assisted development
 - **Architecture** — API contracts, integration patterns, scalability, performance, observability and CI/CD
 
 ---
@@ -130,7 +130,7 @@ A personal AI platform on my portfolio that answers questions about my career wi
 
 **AI & Intelligent Systems**
 
-`RAG` `Semantic Search` `Vector Retrieval` `Azure OpenAI` `Google Gemini` `MCP` `Agentic Workflows` `AI Tool Calling`
+`RAG` `Semantic Search` `Vector Retrieval` `Azure OpenAI` `Google Gemini` `MCP` `Agentic Workflows` `AI Tool Calling` `LangGraph` `Multi-Agent Orchestration` `Langfuse` `LLM Evaluation` `LiteLLM` `Presidio` `AI Security`
 
 ---
 
